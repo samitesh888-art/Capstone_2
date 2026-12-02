@@ -43,7 +43,6 @@ The analysis covers January 2022 through December 2025. Connecticut had 8 stores
 - Technology sales records rose from **122 to 192** in Connecticut and from **266 to 455** in Massachusetts. Average revenue per record stayed nearly flat in Connecticut and fell slightly in Massachusetts.
 
 
-## Visualizations
 
 ## Visualizations
 
