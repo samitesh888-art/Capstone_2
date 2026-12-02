@@ -44,7 +44,12 @@ The analysis covers January 2022 through December 2025. Connecticut had 8 stores
 
 
 ## Visualizations
-_To be completed._
+
+## Visualizations
+
+- **Monthly total revenue by state:** A line chart compares Connecticut and Massachusetts in-store revenue from January 2022 through December 2025.
+- **Monthly revenue per store:** A line chart accounts for the different store counts and shows that both states peaked in October 2025.
+- **Total revenue by product category and state:** A grouped bar chart shows that Technology & Accessories generated the most revenue in both states.
 
 ## Marketing recommendation
 
