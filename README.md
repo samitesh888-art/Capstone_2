@@ -20,8 +20,7 @@ Massachusetts averaged **$6,635.71 in monthly revenue per listed store**, compar
 | Average monthly revenue per listed store | $6,229.75 | $6,635.71 |
 | Median monthly revenue per listed store | $5,886.73 | $6,189.88 |
 | Top store by four-year revenue | New London — $331,116.76 | Worcester — $602,183.44 |
-| Top rewards customer by recorded spend | Marie S. — $4,388.87 | Beverly Crusher — $4,758.92 |
-
+| Top rewards customer by spending on sales records with a matched RewardsID | Marie S. — $4,388.87 | Beverly Crusher — $4,758.92 |
 Stationery and Supplies had the most sales records in both states, while Technology & Accessories generated the most revenue. The sales-record count is not a verified checkout count because the dataset has no transaction ID.
 
 ## October 2025 Technology Findings
@@ -58,10 +57,10 @@ The notebook includes:
 
 ## Data and Limitations
 
-The analysis uses five sample CSV files. `customer_list.csv` is pipe-delimited. Revenue is not profit; the files do not include product costs, campaign spend, or campaign attribution. Revenue-per-store calculations use the listed store counts because store opening and closing dates are not provided.
+The analysis uses five sample CSV files. `customer_list.csv` is pipe-delimited. Revenue is not profit; the files do not include product costs, campaign spend, or campaign attribution. For each month, I divided Massachusetts revenue by its 18 listed stores and Connecticut revenue by its 8 listed stores. I used the same store counts for all 48 months because the data does not include store opening or closing dates.
 
 ## Project Files
-
+d
 - [Analysis notebook](./balcha_sales_analysis.ipynb)
 - `StoreSales.csv` — dated sales records and sale amounts
 - `StoreDetail.csv` — store locations, states, and managers
@@ -76,6 +75,32 @@ The analysis uses five sample CSV files. `customer_list.csv` is pipe-delimited. 
 3. Select a Python kernel with pandas and Matplotlib installed.
 4. Restart the kernel and choose **Run All**.
 
+## Daily Progress
+
+### November 30, 2026 — Project setup
+
+- Created and cloned the `Capstone_2` GitHub repository.
+- Defined the project scope in the README: analyze Emporium sales in Massachusetts and Connecticut from January 2022 through December 2025.
+- Added the five CSV files covering sales, stores, customers, products, and product categories.
+- Created `balcha_sales_analysis.ipynb` in VS Code, installed pandas and Matplotlib, and pushed the initial project files to GitHub.
+
+### December 1–2, 2026 — Data preparation, analysis, and findings
+
+I worked on the analysis across both days and published the notebook and README updates to GitHub on December 2.
+
+- **Prepared the data.** Loaded the five CSV files, converted transaction dates into months, and matched sales records to their store locations. Filtering for the two assigned states produced 42,010 sales records for Massachusetts and 17,378 for Connecticut.
+- **Compared monthly revenue.** Calculated monthly totals for each state across 48 months. Because Massachusetts had 18 listed stores and Connecticut had 8, I also calculated monthly revenue per listed store. Massachusetts averaged $6,635.71 per store per month, compared with $6,229.75 in Connecticut, and led in 33 of the 48 months.
+- **Ranked stores and rewards customers.** Worcester led Massachusetts stores with $602,183.44 in revenue, and New London led Connecticut stores with $331,116.76. Among customers with a matched rewards ID, Beverly Crusher ranked first in Massachusetts ($4,758.92) and Marie S. ranked first in Connecticut ($4,388.87).
+- **Compared product categories.** Matched products to their categories and calculated sales-record counts and revenue by month and state. Stationery and Supplies had the most sales records in both states, while Technology & Accessories generated the most revenue.
+- **Investigated the October 2025 peak.** Technology & Accessories accounted for 70.1% of Connecticut’s revenue increase from September and 79.7% of Massachusetts’s increase. In Massachusetts, technology sales records rose from 266 to 455 while average revenue per record fell from $478.04 to $470.16. The higher record count explained the increase.
+- **Checked whether the October pattern repeated.** Compared September and October across earlier years. Technology revenue fell in both states in October 2023, so the four-year results did not show a consistent October increase.
+- **Developed a marketing recommendation.** Identified laptop models that contributed to the October 2025 increase, including the 14-inch MacBook Pro M2 in both states. Recommended checking inventory and testing a limited promotion by comparing participating stores with similar stores outside the promotion.
+- **Presented the results.** Created a category revenue bar chart and two monthly line charts showing total revenue and revenue per listed store. Updated the README with the findings, recommendation, data limitations, and instructions for running the notebook.
+
+### December 3, 2026 — README review and clarification
+
+- Clarified that the customer spending rankings use sales records whose `RewardsID` matched a customer in the rewards list.
+- Documented the revenue-per-store calculation: each month’s state revenue was divided by 18 listed stores in Massachusetts or 8 in Connecticut. I used the same counts throughout because the data does not include store opening or closing dates.
 ## Video Presentation
 
-_Add the 10-minute presentation link here after recording._
+_Add the 10-minute presentation link here after recording.
