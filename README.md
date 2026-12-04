@@ -103,4 +103,4 @@ I worked on the analysis across both days and published the notebook and README 
 - Documented the revenue-per-store calculation: each month’s state revenue was divided by 18 listed stores in Massachusetts or 8 in Connecticut. I used the same counts throughout because the data does not include store opening or closing dates.
 ## Video Presentation
 
-_Add the 10-minute presentation link here after recording.
+(https://drive.google.com/drive/folders/1-RPO7qRiQSLLY3PAsJkUdTV33-oJBEGL?usp=drive_link)
